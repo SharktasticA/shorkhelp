@@ -136,6 +136,7 @@ P6SW,file,,1,bundled,file,gen,,,BSD 2-Clause (Darwin)
 9zhw,filefrag,,1,bundled,e2fsprogs,dsk,filefrag,,GNU GPLv2 + LGPLv2
 0YNm,find,,1,busybox,,gen,,,GNU GPLv2
 1VUE,findfs,,1,bundled,e2fsprogs,dsk,findfs,,GNU GPLv2 + LGPLv2
+A5X1,findmnt,,1,bundled,util-linux,dsk,findmnt,,GNU GPLv2
 xYsP,fisher,,1,bundled,New BSD Games,fun,fisher,,CC0 1.0 Universal
 yhka,floppycontrol,,1,bundled,fdutils,dsk,floppycontrol,,GNU GPLv2
 eFZJ,floppymeter,,1,bundled,fdutils,dsk,floppymeter,,GNU GPLv2
