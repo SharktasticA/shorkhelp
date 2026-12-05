@@ -29,6 +29,14 @@ OnIu,bc,,1,busybox,,gen,,,GNU GPLv2
 SXQQ,biosdecode,,1,bundled,dmidecode,sys,biosdecode,,GNU GPLv2
 CPBh,blkid,/usr/sbin/e2image,1,bundled,e2fsprogs,dsk,blkid,,GNU GPLv2 + LGPLv2
 PuOO,blkid,!/usr/sbin/e2image,1,busybox,,dsk,,,GNU GPLv2
+k7Xp,btrfs,,1,bundled,btrfs-progs,dsk,btrfs,,GNU GPLv2
+Zb2R,btrfs-convert,,1,bundled,btrfs-progs,dsk,btrfs-convert,,GNU GPLv2
+wT5n,btrfs-find-root,,1,bundled,btrfs-progs,dsk,btrfs-find-root,,GNU GPLv2
+H8cL,btrfs-image,,1,bundled,btrfs-progs,dsk,btrfs-image,,GNU GPLv2
+v1Yd,btrfs-map-logical,,1,bundled,btrfs-progs,dsk,btrfs-map-logical,,GNU GPLv2
+Fa6J,btrfs-select-super,,1,bundled,btrfs-progs,dsk,btrfs-select-super,,GNU GPLv2
+3Qm9,btrfsck,,1,bundled,btrfs-progs,dsk,btrfsck,,GNU GPLv2
+9sUe,btrfstune,,1,bundled,btrfs-progs,dsk,btrfstune,,GNU GPLv2
 hJ4H,bunzip2,,1,busybox,,arc,,,GNU GPLv2
 uDiL,bzcat,,1,busybox,,arc,,,GNU GPLv2
 v7to,bzip2,,1,busybox,,arc,,,GNU GPLv2
@@ -144,8 +152,10 @@ TMUh,fold,,1,busybox,,txt,,,GNU GPLv2
 Gguz,free,,0,busybox,,sys,,,GNU GPLv2
 52qo,fsck,/usr/sbin/e2image,1,bundled,e2fsprogs,dsk,fsck,"fsck.ext2,fsck.ext3,fsck.ext4",GNU GPLv2 + LGPLv2
 hWnE,fsck,!/usr/sbin/e2image,1,busybox,e2fsprogs,dsk,fsck,,GNU GPLv2
+Nq4G,fsck.btrfs,,1,bundled,btrfs-progs,dsk,fsck.btrfs,,GNU GPLv2
 YRPp,fsck.exfat,,1,bundled,exfatprogs,dsk,fsck.exfat,,GNU GPLv2
 7Z6P,fsck.fat,,1,bundled,dosfstools,dsk,fsck.fat,"dosfsck,fsck.msdos,fsck.vfat",GNU GPLv3
+M3hW,fsck.xfs,,1,bundled,xfsprogs,dsk,fsck.xfs,,GNU GPLv2
 0cxu,ftp,,1,bundled,tnftp,net,,,BSD 2-Clause
 dHLO,ftpd,,1,busybox,,net,,,GNU GPLv2
 nAgT,ftpget,,1,busybox,,net,,,GNU GPLv2
@@ -279,8 +289,10 @@ N7NR,mkdosfs,!/sbin/fatlabel,1,busybox,,dsk,,mkfs.vfat,GNU GPLv2
 Xu6y,mke2fs,/usr/sbin/e2image,1,bundled,e2fsprogs,dsk,mke2fs,"mkfs.ext2,mkfs.ext3,mkfs.ext4",GNU GPLv2 + LGPLv2
 zctB,mke2fs,!/usr/sbin/e2image,1,busybox,,dsk,,mkfs.ext2,GNU GPLv2
 ziqr,mkfifo,,1,busybox,,gen,,,GNU GPLv2
+rD0z,mkfs.btrfs,,1,bundled,btrfs-progs,dsk,mkfs.btrfs,,GNU GPLv2
 atAr,mkfs.exfat,,1,bundled,exfatprogs,dsk,mkfs.exfat,,GNU GPLv2
 lxph,mkfs.fat,,1,bundled,dosfstools,dsk,mkfs.fat,"mkdosfs,mkfs.msdos,mkfs.vfat",GNU GPLv3
+y8Ko,mkfs.xfs,,1,bundled,xfsprogs,dsk,mkfs.xfs,,GNU GPLv2
 kHKO,mklost+found,,1,bundled,e2fsprogs,dsk,mklost+found,,GNU GPLv2 + LGPLv2
 Mggo,mkmanifest,,1,bundled,GNU Mtools,gen,mkmanifest,,GNU GPLv3
 bMeb,mknod,,1,busybox,,dsk,,,GNU GPLv2
@@ -534,6 +546,27 @@ s0Ci,whoami,,1,busybox,,usr,,,GNU GPLv2
 dvqg,xargs,,1,busybox,,gen,,,GNU GPLv2
 UJdl,xdfcopy,,1,bundled,fdutils,dsk,xdfcopy,,GNU GPLv2
 cuWx,xdfformat,,1,bundled,fdutils,dsk,xdfformat,,GNU GPLv2
+5Pvb,xfs_admin,,1,bundled,xfsprogs,dsk,xfs_admin,,GNU GPLv2
+Ec2T,xfs_bmap,,1,bundled,xfsprogs,dsk,xfs_bmap,,GNU GPLv2
+jX7a,xfs_copy,,1,bundled,xfsprogs,dsk,xfs_copy,,GNU GPLv2
+L9nQ,xfs_db,,1,bundled,xfsprogs,dsk,xfs_db,,GNU GPLv2
+0fRg,xfs_estimate,,1,bundled,xfsprogs,dsk,xfs_estimate,,GNU GPLv2
+Bu6S,xfs_freeze,,1,bundled,xfsprogs,dsk,xfs_freeze,,GNU GPLv2
+tH1w,xfs_fsr,,1,bundled,xfsprogs,dsk,xfs_fsr,,GNU GPLv2
+Ze4V,xfs_growfs,,1,bundled,xfsprogs,dsk,xfs_growfs,,GNU GPLv2
+a5Ck,xfs_info,,1,bundled,xfsprogs,dsk,xfs_info,,GNU GPLv2
+Y2mD,xfs_io,,1,bundled,xfsprogs,dsk,xfs_io,,GNU GPLv2
+8gJp,xfs_logprint,,1,bundled,xfsprogs,dsk,xfs_logprint,,GNU GPLv2
+Rw3N,xfs_mdrestore,,1,bundled,xfsprogs,dsk,xfs_mdrestore,,GNU GPLv2
+xO9h,xfs_metadump,,1,bundled,xfsprogs,dsk,xfs_metadump,,GNU GPLv2
+Ks7F,xfs_mkfile,,1,bundled,xfsprogs,dsk,xfs_mkfile,,GNU GPLv2
+4bTq,xfs_ncheck,,1,bundled,xfsprogs,dsk,xfs_ncheck,,GNU GPLv2
+Vd1L,xfs_property,,1,bundled,xfsprogs,dsk,xfs_property,,GNU GPLv2
+nE6y,xfs_protofile,,1,bundled,xfsprogs,dsk,xfs_protofile,,GNU GPLv2
+G0uZ,xfs_quota,,1,bundled,xfsprogs,dsk,xfs_quota,,GNU GPLv2
+pA8x,xfs_repair,,1,bundled,xfsprogs,dsk,xfs_repair,,GNU GPLv2
+2Hjc,xfs_rtcp,,1,bundled,xfsprogs,dsk,xfs_rtcp,,GNU GPLv2
+Wm5R,xfs_spaceman,,1,bundled,xfsprogs,dsk,xfs_spaceman,,GNU GPLv2
 HDKg,xsubpp,,1,bundled,Perl,dev,xsubpp,,GNU GPLv1
 9I1n,xt5250,,1,bundled,tn5250,net,xt5250,,GNU LGPLv2.1
 bfg1,xxd,/usr/bin/vim,1,bundled,Vim,dev,xxd,,Vim
